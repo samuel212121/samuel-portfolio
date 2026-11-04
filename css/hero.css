@@ -1,0 +1,49 @@
+/* hero */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:120px 24px 40px;max-width:1400px;margin:0 auto}
+h1{font:400 clamp(56px,11.5vw,190px)/.9 Anton,sans-serif;text-transform:uppercase;margin:0;letter-spacing:.005em}
+h1 em{font:italic 400 .62em/1 "Instrument Serif",serif;text-transform:none;color:var(--signal);display:block;margin-top:.12em}
+.sub{max-width:34em;font-size:clamp(17px,2vw,21px);color:var(--soft);margin:28px 0 8px}
+.prompt{font:italic 400 clamp(26px,3.4vw,40px)/1.1 "Instrument Serif",serif;margin:36px 0 10px}
+
+/* key wall */
+.wall{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 0 10px;margin:0 -24px;padding-inline:24px;scrollbar-width:none}
+.wall::-webkit-scrollbar{display:none}
+.key{flex:0 0 clamp(92px,11vw,150px);scroll-snap-align:start;background:none;border:0;padding:0;text-align:center;transform-origin:50% 0;
+transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.key svg{width:100%;height:auto;display:block;color:var(--line);transition:color .25s,filter .25s}
+.key span{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:6px;transition:color .2s}
+.key:hover,.key:focus-visible{transform:rotate(-6deg) translateY(4px)}
+.key:hover svg,.key:focus-visible svg{color:var(--line2)}
+.key:hover span,.key:focus-visible span{color:var(--ivory)}
+.key.on svg{color:var(--signal);filter:drop-shadow(0 0 18px rgba(255,74,28,.55))}
+.key.on span{color:var(--signal)}
+.key.on:hover svg{color:var(--signal)}
+
+/* key wall v2: black hanging keys, cursor-aware glow, door-opening click */
+.wall{perspective:900px;padding-top:36px;background:linear-gradient(var(--line3),var(--line3)) 0 32px/100% 2px no-repeat;background-attachment:local}
+.key{transition:transform .22s ease-out;will-change:transform}
+.key .sw{display:block;margin:0;transform-origin:50% 6%;animation:sway 4.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+@keyframes sway{from{transform:rotate(-2.6deg)}to{transform:rotate(2.6deg)}}
+.key svg,.key:hover svg,.key:focus-visible svg{color:var(--keyc);transition:color .35s,filter .2s,transform .55s cubic-bezier(.5,0,.2,1);
+filter:drop-shadow(0 0 1.5px var(--keyedge)) drop-shadow(0 0 calc(var(--g,0)*26px) rgba(255,74,28,calc(var(--g,0)*.9)))}
+.key.turn .sw{animation:none}
+.key.turn svg{color:var(--signal);transform:rotate(90deg) scale(1.1);filter:drop-shadow(0 0 34px #FF4A1C)}
+.key.turn span{color:var(--signal)}
+.seam{position:fixed;top:0;bottom:0;width:6px;margin-left:-3px;z-index:120;background:var(--signal);box-shadow:0 0 60px 24px rgba(255,74,28,.7);pointer-events:none}
+@media(prefers-reduced-motion:reduce){.key .sw{animation:none}}
+
+/* hero v3: crowd of identical pawns, one stands out */
+#field{position:absolute;top:0;left:0;width:100%;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.hero{position:relative;z-index:1}
+.hl{font:inherit;text-transform:none;letter-spacing:0;line-height:1;margin:0}
+.hl span{display:block}
+.l1{font:500 clamp(20px,3vw,34px)/1.2 Inter,sans-serif;color:var(--soft)}
+.l1 i{font-style:normal;display:inline-block;animation:fade .7s both;animation-delay:calc(var(--i)*.12s)}
+.l2{display:flex;font:400 clamp(110px,26vw,400px)/.84 Anton,sans-serif;color:var(--signal);letter-spacing:.01em;animation:pulse 3.4s ease-in-out 1.6s infinite}
+.l2 span{display:inline-block;animation:rise .9s cubic-bezier(.2,1.4,.4,1) both;animation-delay:calc(var(--i)*.09s + .35s);
+filter:drop-shadow(0 0 calc(var(--s,0)*30px) rgba(255,74,28,.9));will-change:translate,scale}
+.l3{font:italic 400 clamp(28px,4vw,54px)/1.1 "Instrument Serif",serif;margin-top:.15em;animation:fade .8s 1.2s both}
+@keyframes rise{from{transform:translateY(70%) rotate(10deg);opacity:0}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+@keyframes pulse{50%{text-shadow:0 0 60px rgba(255,74,28,.5)}}
+@media(prefers-reduced-motion:reduce){.l1 i,.l2,.l2 span,.l3{animation:none}}

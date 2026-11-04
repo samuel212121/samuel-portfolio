@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="dark"}try{var l=localStorage.getItem("lang");if(l!=="am"&&l!=="en")l=(navigator.language||"").toLowerCase().indexOf("am")===0?"am":"en";document.documentElement.lang=l}catch(e){}</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samuel · Web developer for businesses that want to be remembered</title>
+<meta name="description" content="I build the whole website: content, structure, design, code and SEO. Pick your business and see what I would build for you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+Ethiopic:wght@400;600;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@500;700&family=Nunito:wght@700;900&family=DM+Sans:wght@500;700&family=Cormorant+Garamond:wght@500;700&family=Fraunces:ital,wght@0,600;1,600&family=Unbounded:wght@600;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/phone.css">
+<link rel="stylesheet" href="css/cards.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/work.css">
+<link rel="stylesheet" href="css/language.css">
+
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a class="lg" href="#top" aria-label="Samuel, home"><span class="av"><img data-photo="b" alt=""></span><b>SAMUEL.</b></a>
+  <nav><a href="#services" data-i="navServices">Services</a><a href="#work" id="navWork" data-i="navWork">Work</a>
+    <button class="lgb" id="lgb" type="button"></button>
+    <button class="tg" id="tg" type="button" role="switch" aria-checked="false" aria-label="Switch to light mode"><span class="tl" id="tgl">Dark</span><span class="bd" aria-hidden="true"><svg class="ic sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="ic moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg></span></button>
+    <a class="cta" id="contactTop" href="#" data-i="contact">Contact</a></nav>
+</header>
+
+<section class="intro" id="intro" aria-label="Introduction">
+  <div class="s1" id="s1" aria-hidden="true">
+    <div class="sun"></div>
+    <div class="words"><span class="w w0" data-i="w0"></span><span class="w w1" data-i="w1"></span><span class="w w2" data-i="w2"></span><span class="w w3" data-i="w3"></span></div>
+    <div class="eagle" id="eagle"><div class="tilt">
+      <svg viewBox="0 0 800 520">
+        <defs>
+          <linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#0c0a09"/><stop offset=".6" stop-color="#2f241b"/><stop offset="1" stop-color="#17120e"/></linearGradient>
+          <radialGradient id="hg" cx=".4" cy=".35"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b9b2a8"/></radialGradient>
+          <linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#8f0f0f"/><stop offset=".5" stop-color="#ff2a2a"/><stop offset="1" stop-color="#9a1010"/></linearGradient>
+          <g id="wing"><path d="M400 250C300 190 150 150 20 175C60 185 80 200 70 215C110 215 120 235 105 250C150 255 165 275 150 292C200 290 230 305 225 325C300 330 360 320 400 300Z" fill="url(#wg)"/><path d="M390 268C300 240 190 225 110 236M390 284C300 270 220 270 160 281M392 300C320 298 270 300 230 310" stroke="#54432f" stroke-width="3" fill="none" opacity=".7"/></g>
+          <path id="rt" d="M342 232C282 212 222 262 150 236C100 218 60 250 0 232L0 268C60 286 100 254 150 270C222 296 282 252 342 252Z" fill="url(#rb)"/>
+        </defs>
+        <g class="wl"><use href="#wing"/></g>
+        <g class="wr"><use href="#wing" transform="translate(800 0) scale(-1 1)"/></g>
+        <ellipse cx="400" cy="345" rx="80" ry="118" fill="#17110d"/>
+        <path d="M352 430L400 508L448 430Z" fill="#f2efe9"/><path d="M330 420L372 495L388 430Z M470 420L428 495L412 430Z" fill="#d9d4cb"/>
+        <circle cx="400" cy="236" r="62" fill="url(#hg)"/>
+        <g fill="#e6e1d9"><circle cx="352" cy="262" r="20"/><circle cx="448" cy="262" r="20"/><circle cx="374" cy="288" r="22"/><circle cx="426" cy="288" r="22"/></g>
+        <path d="M374 262Q400 254 426 262Q421 302 400 326Q379 302 374 262Z" fill="#e9b94a"/><path d="M392 280L400 296L408 280" stroke="#a17a1d" stroke-width="3" fill="none"/>
+        <g class="rl"><use href="#rt"/></g><g class="rr"><use href="#rt" transform="translate(800 0) scale(-1 1)"/></g>
+        <g class="eyes"><circle cx="372" cy="238" r="7"/><circle cx="428" cy="238" r="7"/></g>
+        <path class="band" d="M338 222Q400 204 462 222L462 254Q400 238 338 254Z" fill="url(#rb)"/>
+      </svg>
+    </div></div>
+  </div>
+  <div class="s2" id="s2">
+    <div class="il"><p class="iq" data-i="s2a"></p><p class="iq2" data-i="s2b"></p><ul class="biz" id="biz"></ul><a class="go2 ghost s2call" href="#" data-call="I have a website enquiry" data-i="hcall"></a></div>
+    <div class="ir"><div class="tilt">
+      <svg viewBox="0 0 520 580" role="img" aria-label="A hand lifts a cover to reveal a fresh website on a laptop">
+        <defs><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a45"/><stop offset=".55" stop-color="#ff4a1c"/><stop offset="1" stop-color="#b52a08"/></linearGradient><filter id="bl"><feGaussianBlur stdDeviation="9"/></filter></defs>
+        <g stroke="url(#og)" stroke-linecap="round" fill="none">
+          <path d="M540 600C450 560 390 530 330 500" stroke-width="62"/><ellipse cx="300" cy="495" rx="62" ry="30" fill="url(#og)" stroke="none"/>
+          <path d="M265 488L130 452M268 499L120 484M275 510L140 518M330 480L395 452" stroke-width="22"/>
+        </g>
+        <ellipse cx="260" cy="442" rx="225" ry="36" fill="#7d2308"/><ellipse cx="260" cy="432" rx="225" ry="34" fill="url(#og)"/>
+        <path d="M110 418H410L460 440H60Z" fill="#17171c"/>
+        <rect x="135" y="290" width="250" height="130" rx="8" fill="#0d0d11" stroke="#2b2b33" stroke-width="4"/>
+        <g id="scr" opacity="0"><rect x="147" y="300" width="226" height="8" rx="4" fill="#1d1d24"/><circle cx="156" cy="304" r="2.5" fill="#ff4a1c"/>
+          <text x="147" y="345" font-family="Anton" font-size="30" fill="#F4EFE6">FRESH.</text><text x="147" y="377" font-family="Anton" font-size="30" fill="#ff4a1c">FAST. YOURS.</text>
+          <text x="147" y="399" font-family="Inter" font-size="9.5" fill="#bdb6ab">A website served hot, built to be found.</text><rect x="310" y="326" width="56" height="26" rx="5" fill="#1b1b22"/></g>
+        <g class="smoke" filter="url(#bl)" fill="#ffd9c4"><circle cx="200" cy="300" r="16" style="--d:0s;--x:-30px"/><circle cx="240" cy="296" r="20" style="--d:.5s;--x:10px"/><circle cx="280" cy="300" r="17" style="--d:1s;--x:30px"/><circle cx="320" cy="296" r="18" style="--d:1.5s;--x:-14px"/><circle cx="260" cy="298" r="22" style="--d:2s;--x:20px"/><circle cx="220" cy="298" r="15" style="--d:2.5s;--x:-24px"/></g>
+        <g id="cloche" style="transform-box:view-box;transform-origin:260px 300px">
+          <path d="M60 428A200 225 0 0 1 460 428Z" fill="url(#og)"/><ellipse cx="260" cy="428" rx="204" ry="14" fill="#c9380f"/>
+          <path d="M112 330A170 190 0 0 1 200 237" stroke="rgba(255,255,255,.28)" stroke-width="10" stroke-linecap="round" fill="none"/><circle cx="260" cy="203" r="15" fill="url(#og)"/>
+          <g stroke="url(#og)" stroke-linecap="round" fill="none"><path d="M530 10C470 40 420 80 372 128" stroke-width="58"/><ellipse cx="352" cy="150" rx="46" ry="30" fill="url(#og)" stroke="none" transform="rotate(-30 352 150)"/><path d="M330 160L274 198" stroke-width="20"/><path d="M340 175L276 212" stroke-width="22"/></g>
+        </g>
+      </svg>
+    </div></div>
+  </div>
+  <button class="pull" id="pull"></button>
+  <button class="again corner" data-i="again"></button>
+  <button class="skip" id="skip"></button>
+</section>
+
+<canvas id="field" aria-hidden="true"></canvas>
+<main class="hero" id="top">
+  <h1 class="hl" id="h1" aria-label="Most websites look the same. Yours shouldn’t.">
+    <span class="l1" aria-hidden="true">Most websites look</span>
+    <span class="ghosts" aria-hidden="true"><span style="--n:0">THE SAME</span><span style="--n:1">THE SAME</span><span style="--n:2">THE SAME</span></span>
+    <span class="l2" aria-hidden="true">YOURS</span>
+    <span class="l3" aria-hidden="true">shouldn’t.</span>
+  </h1>
+  <p class="pnote"><i></i><span data-i="pnote"></span></p>
+  <p class="sub"><b data-i="sub1"></b><span data-i="sub2"></span></p>
+  <div class="hcta"><a class="go2" href="#" data-call="I have a website enquiry" data-i="hcall"></a><a class="go2 ghost" id="hwa" href="#" target="_blank" rel="noopener" data-i="hwa"></a><a class="go2 ghost" href="#work" data-i="hwork"></a></div>
+  <ol class="steps"><li><b>1</b><span data-i="st1"></span></li><li><b>2</b><span data-i="st2"></span></li><li><b>3</b><span data-i="st3"></span></li></ol>
+  <p class="prompt" data-i="prompt"></p>
+  <div class="wall" id="wall" role="list"></div>
+  <p class="keyhint" id="keyhint"></p>
+  
+</main>
+
+<section class="sec" id="services">
+  <h2 class="big"><small data-i="svSmall"></small><span data-i="svBig"></span></h2>
+  <div class="sgrid" id="sgrid"></div>
+</section>
+
+<section class="sec meet" id="meet" aria-label="About Samuel">
+  <h2 class="sr" data-i="sr"></h2>
+  <div class="mst" id="mst">
+    <p class="mk" data-i="mk"></p>
+    <div class="mw mw-back" aria-hidden="true" data-i="mwBack"></div>
+    <div class="mp"><div class="flip" id="flip" role="button" tabindex="0" aria-label="Flip the photo"><div class="fc"><img data-photo="a" alt="Samuel, web developer"></div><div class="fc bk"><img data-photo="b" alt="Portrait of Samuel"></div></div></div>
+    <div class="mw mw-front" aria-hidden="true" data-i="mwFront"></div>
+    <p class="mtag" data-i="mtag"></p>
+    <p class="mhint" data-i="mhint"></p>
+  </div>
+  <div class="mfoot"><p data-i="mfoot"></p><div><a class="go2" href="#" data-call="I saw your About section" data-i="callS"></a><a class="go2 ghost" href="#work" data-i="seeWork"></a></div></div>
+</section>
+
+<section class="sec" id="brief">
+  <h2 class="big"><small data-i="bSmall"></small><span data-i="bBig"></span></h2>
+  <div class="card solo" id="wizard"></div>
+</section>
+
+<footer class="foot"><span data-i="foot1"></span> <a class="calllink" href="tel:+251988133678" data-call="I have a website enquiry" data-i="footCall"></a> <button class="again" style="margin-left:18px" data-i="again"></button></footer>
+<div class="phone" id="phone" role="dialog" aria-modal="true" aria-labelledby="ptitle" aria-hidden="true">
+  <button class="pclose" id="pclose" aria-label="Close" data-ia="pClose">✕</button>
+  <div class="pin">
+    <div class="pl"><svg id="phsvg" viewBox="0 0 440 460" aria-hidden="true">
+      <defs><linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d2d36"/><stop offset="1" stop-color="#111116"/></linearGradient><linearGradient id="phg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a45"/><stop offset="1" stop-color="#17171c"/></linearGradient></defs>
+      <ellipse cx="220" cy="448" rx="175" ry="10" fill="rgba(0,0,0,.55)"/>
+      <path d="M92 206C40 240 30 300 70 336" stroke="#2a2a33" stroke-width="5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
+      <path d="M70 440L98 232Q102 214 122 214H318Q338 214 342 232L370 440Z" fill="url(#pbg)" stroke="#2d2d36" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M98 232Q102 214 122 214H318Q338 214 342 232" stroke="#FF4A1C" stroke-width="3" fill="none"/>
+      <rect x="146" y="226" width="148" height="42" rx="6" fill="#050507" stroke="#3a3a44"/><text id="pd" x="154" y="254"></text>
+      <g id="pkeys"></g>
+      <rect x="86" y="196" width="40" height="14" rx="3" fill="#0b0b0e"/><rect x="314" y="196" width="40" height="14" rx="3" fill="#0b0b0e"/>
+      <g id="hs"><path d="M72 196Q72 150 116 150H324Q368 150 368 196V206H326V184Q326 182 322 182H118Q114 182 114 184V206H72Z" fill="url(#phg)" stroke="#4a4a56" stroke-width="2"/><path d="M130 160H310" stroke="rgba(255,255,255,.18)" stroke-width="4" stroke-linecap="round"/>
+        <g class="wv"><path d="M382 150Q394 170 382 190"/><path d="M398 138Q416 170 398 202"/><path d="M414 126Q438 170 414 214"/></g></g>
+    </svg></div>
+    <div class="pr">
+      <p class="pctx" id="pctx"></p>
+      <h2 id="ptitle" data-i="pTitle"></h2>
+      <a class="num" id="pnum" href="tel:+251988133678">0988133678</a>
+      <div class="pact" id="pact"><a class="go2" id="pcall" href="tel:+251988133678" data-i="pCall"></a><a class="go2 ghost" id="pwa" href="#" target="_blank" rel="noopener" data-i="pWa"></a><button class="go2 ghost" id="pcopy" type="button" data-i="pCopy"></button></div>
+      <button class="tlink" id="pform" type="button" data-i="pForm"></button><button class="tlink" id="psnd" type="button"></button>
+      <form id="pf" hidden>
+        <label><span data-i="pfName"></span><input id="pfn" required autocomplete="name"></label>
+        <label><span data-i="pfBiz"></span><select id="pfb"></select></label>
+        <label><span data-i="pfNeed"></span><textarea id="pfm" rows="3" required></textarea></label>
+        <div><button class="go2" type="submit" data-i="pfSend"></button><button class="go2 ghost" type="button" id="pfe" data-i="pfEmail"></button></div>
+      </form>
+    </div>
+  </div>
+</div>
+<div class="kc" id="kc" aria-hidden="true" data-i="kc"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="k" viewBox="0 0 60 170">
+    <path fill-rule="evenodd" fill="currentColor" d="M30 2a22 22 0 1 0 0 44 22 22 0 0 0 0-44zm0 12a10 10 0 1 1 0 20 10 10 0 0 1 0-20z"/>
+    <path fill="currentColor" d="M25 46h10v108l-5 14-5-14z"/>
+    <path fill="currentColor" d="M35 104h12v8H35zm0 20h9v8h-9z"/>
+  </symbol>
+</svg>
+
+<section class="work" id="work" aria-hidden="true" aria-label="My work">
+  <button class="wback" id="wback" type="button" data-i="back"></button>
+  <div class="wh"><h2 data-i="workT"></h2><p data-i="workS"></p></div>
+  <div class="wstage" id="wstage"><div class="wring" id="wring"></div></div>
+  <a class="go2 wcta" href="#" data-call="I want to hire you" data-i="hire"></a>
+  <div class="wprev" id="wprev"></div>
+</section>
+<section class="chapter" id="chapter" aria-live="polite"></section>
+<button class="back" id="back" data-i="allKeys"></button>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/core.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/keys.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/phone.js"></script>
+<script src="js/wizard.js"></script>
+<script src="js/photos.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/meet.js"></script>
+<script src="js/work.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

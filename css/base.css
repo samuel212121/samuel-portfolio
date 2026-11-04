@@ -1,0 +1,18 @@
+:root{--ink:#0B0B0F;--ivory:#F4EFE6;--signal:#FF4A1C;--muted:#9a958c;--soft:#cfc9bd;--line:#26262e;--line2:#44444f;--line3:#3a3a44;--card:#15151b;--stage1:#2a150c;--stage2:#0B0B0F;--s1bg:#050507;--keyc:#2a2a33;--keyedge:rgba(244,239,230,.4);--gold:#F2D28B;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html,body{margin:0}
+body{background:var(--ink);color:var(--ivory);font:400 17px/1.55 Inter,system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+
+/* top bar: Contact and Services always visible */
+.bar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;
+padding:calc(env(safe-area-inset-top,0px) + 14px) 24px 14px;mix-blend-mode:normal}
+.bar b{font:400 22px Anton,sans-serif;letter-spacing:.04em}
+.bar nav{display:flex;gap:20px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.bar nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.bar nav a:hover{border-color:var(--signal)}
+.bar .cta{background:var(--signal);color:var(--onsig);padding:6px 14px;border-radius:99px;font-weight:600}
