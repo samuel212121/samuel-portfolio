@@ -2,14 +2,14 @@
 // ---- Work: curved 3D carousel + in-page preview ----
 // To add a real project: put its link in "url" below. While "url" is empty, the Visit site button does nothing.
 const WORKS=[
- {slug:"restaurant",title:"Project 01",type:"Restaurant website",blurb:"A sample project. Your real work and link replace this card.",built:["Menu pages","Online table booking","Maps listing"],url:""},
- {slug:"furniture",title:"Project 02",type:"Furniture catalogue",blurb:"A sample project. Your real work and link replace this card.",built:["Product galleries","Custom order form","Order tracking"],url:""},
- {slug:"health",title:"Project 03",type:"Clinic website",blurb:"A sample project. Your real work and link replace this card.",built:["Doctor profiles","Appointment booking","Maps listing"],url:""},
- {slug:"school",title:"Project 04",type:"School website",blurb:"A sample project. Your real work and link replace this card.",built:["Admissions and fees","Events calendar","Parent portal"],url:""},
- {slug:"corporate",title:"Project 05",type:"Corporate website",blurb:"A sample project. Your real work and link replace this card.",built:["Services pages","Project references","Quote requests"],url:""},
- {slug:"cars",title:"Project 06",type:"Car dealership",blurb:"A sample project. Your real work and link replace this card.",built:["Inventory filters","Test-drive booking","Financing forms"],url:""},
- {slug:"backend",title:"Project 07",type:"Booking system",blurb:"A sample project. Your real work and link replace this card.",built:["API and login","Admin dashboard","Payments"],url:""},
- {slug:"other",title:"Project 08",type:"Custom website",blurb:"A sample project. Your real work and link replace this card.",built:["Planned around customers","Custom features","SEO"],url:""}
+ {slug:"restaurant",title:"Project 01",type:"Restaurant website",blurb:"",built:["Menu pages","Online table booking","Maps listing"],url:""},
+ {slug:"furniture",title:"Project 02",type:"Furniture catalogue",blurb:"",built:["Product galleries","Custom order form","Order tracking"],url:""},
+ {slug:"health",title:"Project 03",type:"Clinic website",blurb:"",built:["Doctor profiles","Appointment booking","Maps listing"],url:""},
+ {slug:"school",title:"Project 04",type:"School website",blurb:"",built:["Admissions and fees","Events calendar","Parent portal"],url:""},
+ {slug:"corporate",title:"Project 05",type:"Corporate website",blurb:"",built:["Services pages","Project references","Quote requests"],url:""},
+ {slug:"cars",title:"Project 06",type:"Car dealership",blurb:"",built:["Inventory filters","Test-drive booking","Financing forms"],url:""},
+ {slug:"backend",title:"Project 07",type:"Booking system",blurb:"",built:["API and login","Admin dashboard","Payments"],url:""},
+ {slug:"other",title:"Project 08",type:"Custom website",blurb:"",built:["Planned around customers","Custom features","SEO"],url:""}
 ];
 const work=$("#work"),ring=$("#wring"),wstage=$("#wstage"),wprev=$("#wprev");
 let prevIdx=-1,workOpen=false,rot=0,vel=0,dragging=false,lx=0,moved=0,pause=0,lastT=0,wraf=0,wPrevOv="";
