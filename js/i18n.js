@@ -33,7 +33,7 @@ en:{
  getStarted:"Get started",visit:"Visit site ↗",soon:"Link coming soon",startLike:"Start one like this",
  blurb:"A sample project. Your real work and link replace this card.",projectWord:"Project",
  websitesFor:"Websites for",build:"What I build",get:"What you get",inc:["Content","Structure","Design","Code","SEO"],
- note:"Example scene. Yours gets its own colours, words and photos.",replay:"↺ tap to replay",
+ note:"Yours gets its own colours, words and photos.",replay:"↺ tap to replay",
  callBtn:"Call Samuel",waBtn:"WhatsApp",emailBtn:"Email Samuel",
  ding:"ding!",growth:"Your growth",priceA:"YOUR",priceB:"PRICE",shape:"your idea, your shape",
  step:"Step",of:"of",q1:"What business do you run?",q2:"What do you want the website to do first?",q3:"When do you want to launch?",
