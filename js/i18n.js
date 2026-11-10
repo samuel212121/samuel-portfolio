@@ -20,7 +20,7 @@ en:{
  unlock:"Unlock →",unlockAria:"Open the website for",kc:"Open",
  st1:"Tell me about your business",st2:"I build everything",st3:"Customers find and contact you",
  svSmall:"Everything for your website",svBig:"What I do",talk:"Talk to Samuel",
- mk:"They call him",mwBack:"Samuel",mwFront:"Builds",sr:"They call him Samuel. Samuel builds websites.",
+ mk:"collab WZ me",mwBack:"Samuel",mwFront:"Builds",sr:"They call him Samuel. Samuel builds websites.",
  mtag:"Web developer · Addis Ababa · Worldwide",mhint:"tap the photo to flip it",
  mfoot:"I build the whole website: content, structure, design, code and SEO.",callS:"Call Samuel",seeWork:"See my work",
  bSmall:"Ready? Tell me",bBig:"Your brief",
