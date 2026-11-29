@@ -31,7 +31,7 @@ en:{
  waHi:"Hi Samuel, I saw your portfolio. ",dot:".",
  workT:"My Work",workS:"Sample projects. Drag to explore, tap one to preview.",hire:"Hire me",back:"← Back",allKeys:"← All keys",
  getStarted:"Get started",visit:"Visit site ↗",soon:"Link coming soon",startLike:"Start one like this",
- blurb:"A sample project. Your real work and link replace this card.",projectWord:"Project",
+ blurb:"",projectWord:"Project",
  websitesFor:"Websites for",build:"What I build",get:"What you get",inc:["Content","Structure","Design","Code","SEO"],
  note:"Yours gets its own colours, words and photos.",replay:"↺ tap to replay",
  callBtn:"Call Samuel",waBtn:"WhatsApp",emailBtn:"Email Samuel",
